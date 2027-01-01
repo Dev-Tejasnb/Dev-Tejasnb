@@ -169,7 +169,7 @@ Learning:
 
 # 💡 Quote
 
-> **"Code with purpose. Build with passion. Learn without limits."**
+> **"Code with purpose. Build with passion. Learn without limits.."**
 
 ---
 
